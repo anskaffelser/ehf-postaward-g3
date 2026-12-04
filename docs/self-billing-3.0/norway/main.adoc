@@ -1,0 +1,38 @@
+:shared-dir: ../../_common
+:lang: en
+:doctitle: EHF Self-Billing 3.0
+
+include::{shared-dir}/settings.adoc[]
+
+= {doctitle}
+{name-difi-en}
+v3.0.3
+:doctype: book
+:icons: font
+:toc: left
+:toclevels: 2
+:source-highlighter: coderay
+:source-language: xml
+:sectanchors:
+:sectnums:
+:title-logo-image: {shared-dir}/images/logo.jpg
+
+
+:leveloffset: +1
+
+= Introduction
+
+Peppol BIS Self-Billing 3.0 is called EHF Selvfakturering og Peppol BIS Self-Billing 3.0 in Norway.
+EHF Selvfakturering og Peppol BIS Self-Billing 3.0 is based on the Peppol BIS Self-Billing 3.0 specification.
+This specification is a Core Invoice Usage Specification (CIUS) of EN 16931.
+Any instance documents following this CIUS will always be compliant with the European Standard (EN 16931).
+Since EHF Selvfakturering og Peppol BIS Self-Billing 3.0 is rebranding of Peppol BIS Self-Billing 3.0 must all issues, bugs or comments to the specification be reported at the OpenPeppol Service Desk as "Request for Change (RFC)".
+The purpose of this page is to provide advice based on questions from the Norwegian market.
+
+
+= Description
+
+It is recommended to enter "avregnet hittil i år”- “settled this year” in the notes field:
+>Lenken bør ligge i klartekst ikke med navnet på spesifikasjonen: Peppol BIS Self-Billing 3.0 - May 2026 Release
+If a avregningsrapport / settlement report is to be sent, you can use:
+https://docs.peppol.eu/poacc/self-billing/3.0/upcoming/syntax/ubl-invoice/cac-AdditionalDocumentReference/
