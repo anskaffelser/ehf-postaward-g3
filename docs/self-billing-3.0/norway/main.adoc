@@ -33,8 +33,11 @@ The purpose of this page is to provide advice based on questions from the Norweg
 = Description
 
 It is recommended to enter "avregnet hittil i år”- “settled this year” in the notes field:
- Peppol BIS Self-Billing 3.0 - May 2026 Release : https://docs.peppol.eu/poacc/self-billing/3.0/upcoming/syntax/ubl-invoice/cbc-Note/[cbc-Note]
+ Peppol BIS Self-Billing 3.0 - May 2026 Release :
+
+* link:https://docs.peppol.eu/poacc/self-billing/3.0/upcoming/syntax/ubl-invoice/cbc-Note/[cbc-Note]
 
 
-If a avregningsrapport / settlement report is to be sent, you can use:
-  https://docs.peppol.eu/poacc/self-billing/3.0/upcoming/syntax/ubl-invoice/cac-AdditionalDocumentReference[AdditionalDocumentReference]
+If a settlement report (avregningsrapport) is to be sent, you can use:
+
+* link:https://docs.peppol.eu/poacc/self-billing/3.0/upcoming/syntax/ubl-invoice/cac-AdditionalDocumentReference[AdditionalDocumentReference]
