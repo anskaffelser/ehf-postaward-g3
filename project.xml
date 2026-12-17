@@ -7,6 +7,12 @@
 
     <Resource>
         <Type>Doc-1</Type>
+        <Path>self-billing-3.0/norway/</Path>
+        <Title>Norwegian implementation of Self-Billing 3.0</Title>
+        <Tag>self-billing-3.0</Tag>
+    </Resource>
+    <Resource>
+        <Type>Doc-1</Type>
         <Path>billing-3.0/norway/</Path>
         <Title>Norwegian implementation of EN16931</Title>
         <Tag>billing-3.0</Tag>
@@ -633,6 +639,10 @@
     <Tag>
         <Identifier>payment-request-3.0</Identifier>
         <Title>EHF Payment Request 3.0</Title>
+    </Tag>
+    <Tag>
+        <Identifier>self-billing-3.0</Identifier>
+        <Title>EHF Self-Billing 3.0</Title>
     </Tag>
     <Tag>
         <Identifier>release</Identifier>
